@@ -1,0 +1,13 @@
+{
+	"/": [],
+	"/films": [
+		"src/routes/films/+page.ts"
+	],
+	"/films/add": [],
+	"/films/[id]": [
+		"src/routes/films/[id]/+page.ts"
+	],
+	"/films/[id]/edit": [
+		"src/routes/films/[id]/edit/+page.ts"
+	]
+}
